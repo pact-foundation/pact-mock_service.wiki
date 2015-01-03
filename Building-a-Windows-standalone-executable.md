@@ -7,4 +7,5 @@
 1. gem install json
 1. gem install ioconsole
 1. Go to gem directory (on my machine C:\Rub200\lib\ruby\gems\2.0.0\gems\pact-1.3.3\bin\
+
     $ ocra pact
