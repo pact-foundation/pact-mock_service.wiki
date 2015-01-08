@@ -4,7 +4,7 @@
 * Run devkitvars.bat from extracted developer kit in ruby command prompt
 
 ```
-gem install pact ocra json ioconsole
+gem install pact ocra json io-console
 ```
 
 * Go to gem directory (on my machine C:\Rub200\lib\ruby\gems\2.0.0\gems\pact-1.3.3\bin\
