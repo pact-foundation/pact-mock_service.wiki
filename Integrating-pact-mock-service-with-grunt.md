@@ -5,7 +5,7 @@ You will need to install:
   
     npm install grunt-shell-spawn --save-dev
   
-version 0.3.1 +, earlier versions will not work with Windows 32.
+Make sure grunt-shell-spawn is version 0.3.1 +, earlier versions will not work with Windows 32.
   
     npm install grunt-wait --save-dev  
     npm install grunt-mkdir --save-dev
