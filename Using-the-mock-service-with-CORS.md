@@ -44,3 +44,7 @@ If you are using karma, use the following configuration (choose the browser(s) y
 
 ### 2. Start the mock service with the --cors-enabled option
 
+Not released yet!
+
+Start the mock service with `--cors-enabled`. This will allow the mock service to respond to OPTIONS requests for your mocked interactions, without you having to set up an OPTIONS interaction that would end up in the pact file.
+
