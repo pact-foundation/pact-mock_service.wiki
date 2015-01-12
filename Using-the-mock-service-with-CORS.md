@@ -21,3 +21,26 @@ If your application will be making CORS requests in real life, then stub the OPT
 
 
 ## When you will not be using CORS in real life
+
+The mock service operates on a port that won't be the same as the port your tests are running on, which will generally cause your browser to make an OPTIONS request before it invokes the real request. If, in real life, you will be running your UI code and your back end on the same host and port, and will therefore not be using CORS, then you have two options for using the mock service.
+
+### 1. Turn off browser security
+
+If you are using karma, use the following configuration (choose the browser(s) you want).
+
+```json
+    browsers: ['PhantomJS_without_security','Chrome_without_security'],
+    customLaunchers: {
+      Chrome_without_security: {
+        base: 'Chrome',
+        flags: ['--disable-web-security']
+      },
+      PhantomJS_without_security: {
+        base: 'PhantomJS',
+        flags: ['--web-security=false']
+      }
+    }
+```
+
+### 2. Start the mock service with the --cors-enabled option
+
