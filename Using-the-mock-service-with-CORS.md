@@ -1,6 +1,6 @@
-## When you will be using CORS in real life
+## When you will be using CORS in real life and you want to verify the CORS requests
 
-If your application will be making CORS requests in real life, and you want to verify the OPTIONS requests as part of your pact tests, then stub the OPTIONS request the way you would stub a normal request.
+If your application will be making CORS requests in real life, and you want to verify the CORS and OPTIONS requests as part of your pact tests, then stub the OPTIONS request the way you would stub a normal request.
 
 ```ruby
   some_provider
