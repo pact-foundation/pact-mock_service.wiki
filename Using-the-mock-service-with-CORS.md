@@ -28,7 +28,7 @@ The mock service operates on a port that won't be the same as the port your test
 
 If you are using karma, use the following configuration (choose the browser(s) you want).
 
-```json
+```javascript
     browsers: ['PhantomJS_without_security','Chrome_without_security'],
     customLaunchers: {
       Chrome_without_security: {
