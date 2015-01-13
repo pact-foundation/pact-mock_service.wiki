@@ -1,6 +1,6 @@
 If you are using the Pact to run Javascript tests within a browser, you will have to deal with [CORS][cors] because the port that the mock service is running on will not be the same as the port your tests are running from. You can handle this in a few ways, depending on whether or not you will be using CORS in real life, and whether or not you want to use Pact to verify the CORS requests.
 
-## When you are using CORS in real life, and you want Pact to verify the CORS requests
+## When you will be using CORS in real life, and you want Pact to verify the CORS requests
 
 If your application will be making CORS requests in real life, and you want to verify the CORS and OPTIONS requests as part of your pact tests, then stub the OPTIONS request the way you would stub a normal request.
 
