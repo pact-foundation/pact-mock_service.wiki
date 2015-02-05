@@ -42,7 +42,7 @@ If you are using karma, use the following configuration (choose the browser(s) y
     }
 ```
 
-### Option 2. Start the mock service with the --cors-enabled option
+### Option 2. Start the mock service with the --cors option
 
 Not released yet!
 
