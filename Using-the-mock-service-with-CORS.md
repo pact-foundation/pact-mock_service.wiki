@@ -22,7 +22,7 @@ If your application will be making CORS requests in real life, and you want to v
 ```
 
 
-## When will not be using CORS in real life or you don't want Pact to verify CORS requests
+## When you will not be using CORS in real life OR you don't want Pact to verify CORS requests
 
 ### Option 1. Turn off browser security in the tests
 
